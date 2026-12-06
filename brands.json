@@ -1,0 +1,122 @@
+[
+  {
+    "name": "armi ai software",
+    "sector": "Teknoloji",
+    "description": "yapay zeka , otomasyon",
+    "audience": "20-60",
+    "competitors": "",
+    "vision": "",
+    "mission": "",
+    "values": "",
+    "personality": [
+      "Yenilikçi",
+      "Güvenilir"
+    ],
+    "tone": "Profesyonel",
+    "preferred": "Otomatik seç",
+    "analysis": {
+      "positioning": "armi ai software, Teknoloji sektöründe 20-60 kitlesine yönelik; yenilikçi, güvenilir marka karakteriyle ayrışmayı hedefleyen bir markadır. İletişimde profesyonel bir dil kullanarak sunduğu faydayı açık ve tutarlı biçimde anlatmalıdır.",
+      "story": "armi ai software, teknoloji alanında yapay zeka , otomasyon amacıyla yola çıkan bir markadır. yenilikçi, güvenilir bir karakterle hedef kitlesine tutarlı bir deneyim sunmayı hedefler. Markanın yaklaşımı; güven, kalite, yenilik değerleri etrafında şekillenir.",
+      "audience": "20-60",
+      "values": [
+        "güven",
+        "kalite",
+        "yenilik"
+      ],
+      "vision": "Teknoloji alanında tercih edilen ve güven duyulan markalardan biri olmak.",
+      "mission": "20-60 için erişilebilir, faydalı ve tutarlı çözümler sunmak.",
+      "slogans": [
+        "armi ai software: Fikrin, güçlü bir markaya dönüşsün.",
+        "Geleceğe armi ai software ile iz bırak.",
+        "Değer katan fikirler. Güven veren deneyimler."
+      ],
+      "communication": [
+        "Her içerikte müşteriye sağlanan temel faydayı kısa ve anlaşılır biçimde vurgulayın.",
+        "Profesyonel iletişim tonunu web sitesi, sosyal medya ve müşteri destek kanallarında tutarlı kullanın.",
+        "Ürün özelliklerinden önce müşterinin hangi sorununu çözdüğünüzü anlatın.",
+        "Müşteri deneyimi, uzmanlık ve gerçek kullanım örnekleriyle güven oluşturun."
+      ],
+      "typography": "Başlıklarda modern ve güçlü bir sans-serif; uzun metinlerde yüksek okunabilirliğe sahip sade bir sans-serif tercih edin. Örnekler: Montserrat + Inter veya Poppins + Open Sans.",
+      "logo_concept": "armi ai software için teknoloji sektörünü çağrıştıran sade bir sembol ile kolay okunur bir kelime işaretinin birlikte kullanıldığı, dijital ortamlarda ölçeklenebilir bir logo yaklaşımı önerilir."
+    },
+    "palette": [
+      {
+        "name": "Ana renk",
+        "hex": "#14213D"
+      },
+      {
+        "name": "İkincil",
+        "hex": "#2563EB"
+      },
+      {
+        "name": "Vurgu",
+        "hex": "#60A5FA"
+      },
+      {
+        "name": "Açık zemin",
+        "hex": "#DBEAFE"
+      },
+      {
+        "name": "Nötr",
+        "hex": "#F8FAFC"
+      }
+    ],
+    "social": {
+      "instagram_bio": "armi ai software | Teknoloji\narmi ai software, Teknoloji sektöründe 20-60 kitlesine yönelik; yenilikçi, güvenilir marka kara\nDetaylar ve bizimle iletişim için mesaj gönderin.",
+      "linkedin": "armi ai software, Teknoloji alanında 20-60 kitlesine yönelik çözümler sunmayı hedefleyen bir markadır. 20-60 için erişilebilir, faydalı ve tutarlı çözümler sunmak. Marka yaklaşımımız; güven, kalite, yenilik değerlerine dayanır.",
+      "ideas": [
+        "armi ai software nasıl ortaya çıktı? Marka hikâyemiz",
+        "Hedef kitlenizin yaşadığı temel sorun ve çözüm yaklaşımınız",
+        "Ürün veya hizmetinizin öne çıkan 3 faydası",
+        "Sık sorulan 5 soruya kısa yanıtlar",
+        "Sektörünüzde doğru bilinen yanlışlar",
+        "Bir ürün/hizmetin arka planındaki üretim süreci",
+        "Müşteri deneyimini iyileştirmek için yaptıklarımız",
+        "Ekibin veya kurucunun markaya bakış açısı",
+        "Marka değerlerimizi günlük işimize nasıl yansıtıyoruz?",
+        "Takipçiler için faydalı ipuçları ve mini rehber"
+      ],
+      "calendar": [
+        {
+          "Gün": "1. Hafta / Pazartesi",
+          "Format": "Carousel",
+          "İçerik": "armi ai software nasıl ortaya çıktı? Marka hikâyemiz"
+        },
+        {
+          "Gün": "1. Hafta / Çarşamba",
+          "Format": "Reels",
+          "İçerik": "Hedef kitlenizin yaşadığı temel sorun ve çözüm yaklaşımınız"
+        },
+        {
+          "Gün": "1. Hafta / Cuma",
+          "Format": "Tek görsel",
+          "İçerik": "Ürün veya hizmetinizin öne çıkan 3 faydası"
+        },
+        {
+          "Gün": "2. Hafta / Pazartesi",
+          "Format": "Carousel",
+          "İçerik": "Sık sorulan 5 soruya kısa yanıtlar"
+        },
+        {
+          "Gün": "2. Hafta / Çarşamba",
+          "Format": "Reels",
+          "İçerik": "Sektörünüzde doğru bilinen yanlışlar"
+        },
+        {
+          "Gün": "2. Hafta / Cuma",
+          "Format": "Hikâye",
+          "İçerik": "Bir ürün/hizmetin arka planındaki üretim süreci"
+        }
+      ],
+      "hashtags": [
+        "armi ai software",
+        "Teknoloji",
+        "marka",
+        "markastratejisi",
+        "dijitalkimlik",
+        "girişimcilik",
+        "markayönetimi"
+      ]
+    }
+  }
+]
